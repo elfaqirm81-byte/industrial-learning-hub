@@ -9,6 +9,7 @@ export default function Header() {
           <Link href="/courses" className="hover:opacity-70">Cours</Link>
           <Link href="/freebies" className="hover:opacity-70">Ressources</Link>
           <Link href="/blog" className="hover:opacity-70">Articles</Link>
+          <Link href="/transcription" className="hover:opacity-70">Transcription</Link>
           <Link href="/about" className="hover:opacity-70">À propos</Link>
           <Link href="/contact" className="hover:opacity-70">Contact</Link>
         </nav>
